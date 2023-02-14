@@ -4,7 +4,7 @@
 We recommend using MATLAB 2021a or newer. You can download MATLAB from the [Mathworks](https://www.mathworks.com) website. If your institution does not have a license, you can temporarily use a trial version.
 
 ## Cloning Git Repository
-- Install [Git for Windows](https://gitforwindows.org)
+- For Windows-based machines, install [Git for Windows](https://gitforwindows.org)
 - Install [GitHub Desktop](https://desktop.github.com) (not available on Linux)
 - Using GitHub Desktop, clone the DanuserLab Biosensor Repository with GitHub Desktop
 
