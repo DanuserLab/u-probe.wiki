@@ -1,4 +1,4 @@
-#Installation
+# Installation
 
 ## MATLAB
 We recommend using MATLAB 2021a or newer. You can download MATLAB from the [Mathworks](https://www.mathworks.com) website. If your institution does not have a license, you can temporarily use a trial version.
