@@ -48,4 +48,4 @@ This parameter specifies the maximum size of gaps that need to be closed in the 
 
 #### Radius of Growth:
 
-This parameter determines the radius in pixels by which the mask needs to be grown before edge refinement. This may be necessary if the object to be segmented is not entirely contained within
+This parameter determines the radius in pixels by which the mask needs to be grown before edge refinement. This may be necessary if the object to be segmented is not entirely contained within the input mask. This parameter is optional, and the default value is 3.
