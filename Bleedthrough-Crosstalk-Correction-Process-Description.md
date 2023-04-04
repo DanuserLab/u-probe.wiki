@@ -2,10 +2,10 @@
 
 "Bleedthrough" occurs when the fluorophore from one channel contributes to the intensity in another channel, due to spectral overlap or imperfect filtering. With single-chain (intramolecular) biosensors, the localization of the fluorophores in each channel is always identical. Therefore, the bleedthrough contribution is automatically canceled out during the ratioing step. However, with dual-chain (intermolecular) biosensors, the localization is almost always at least slightly different for the two fluorophores, which means that bleedthrough must be corrected. This is achieved by determining the bleedthrough coefficients in a separate experiment where each half of the sensor is imaged independently. These coefficients are then used to correct the actual fluorophore images. The coefficients can be calculated from these bleedthrough experiments using the Bleedthrough coefficient calculation tool in the “Tools” menu on the “Control Panel – Biosensors” (see [the user's manual](https://github.com/DanuserLab/Biosensor/wiki/Bleedthrough-Coefficient-Calculation-Description) for more details).
 
-<img src="https://github.com/DanuserLab/Biosensor/raw/master/img/CFP_YFP_emissionSepctra.jpg" alt="CFP_YFP_overlapping_emissionSepctra" width="100">
-<img src="https://github.com/DanuserLab/Biosensor/raw/master/img/CFP_YFP_excitationSepctra.jpg" alt="CFP_YFP_overlapping_excitationSepctra" width="100">
+<img src="https://github.com/DanuserLab/Biosensor/raw/master/img/CFP_YFP_emissionSepctra.jpg" alt="CFP_YFP_overlapping_emissionSepctra" width="500">
+<img src="https://github.com/DanuserLab/Biosensor/raw/master/img/CFP_YFP_excitationSepctra.jpg" alt="CFP_YFP_overlapping_excitationSepctra" width="500">
 
-Figure 1. Top: due to overlapping emission spectra, CFP fluorophore emission is collected by the YFP filter set (bleedthrough). Bottom: due to overlapping excitation spectra, YFP fluorophore is partially excited by the CFP excitation (crosstalk).
+Figure 1. Left: due to overlapping emission spectra, CFP fluorophore emission is collected by the YFP filter set (bleedthrough). Right: due to overlapping excitation spectra, YFP fluorophore is partially excited by the CFP excitation (crosstalk).
 
 ### Parameter Descriptions:
 
