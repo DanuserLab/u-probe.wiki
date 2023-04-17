@@ -9,7 +9,7 @@
 - [Cropping Shade Corrected Movie Process Description](https://github.com/DanuserLab/Biosensor/wiki/Cropping-Shade-Corrected-Movie-Process-Description)
 - [Segmentation Process Description](https://github.com/DanuserLab/Biosensor/wiki/Segmentation-Process-Description)
   - [Thresholding Process Description](https://github.com/DanuserLab/Biosensor/wiki/Thresholding-Process-Description)
-  - [MSA (multi-scale automatic) Segmentation Process Description](https://github.com/DanuserLab/Biosensor/wiki/MSA-(multi-scale-automatic)-Segmentation-Process-Description)
+  - [MSA (Multi-Scale Automatic) Segmentation Process Description](https://github.com/DanuserLab/Biosensor/wiki/MSA-(Multi-Scale-Automatic)-Segmentation-Process-Description)
   - [External Segmentation Process Description](https://github.com/DanuserLab/Biosensor/wiki/External-Segmentation-Process-Description)
 - [Background Mask Process Description](https://github.com/DanuserLab/Biosensor/wiki/Background-Mask-Process-Description)
 - [Mask Refinement Process Description](https://github.com/DanuserLab/Biosensor/wiki/Mask-Refinement-Process-Description)
