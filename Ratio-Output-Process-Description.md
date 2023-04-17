@@ -22,20 +22,20 @@ This allows you to specify the directory to save the .tif ratio images to. They 
 
 This allows you to export the ratio output as a movie (in .avi and/or .mov format).
 
-##### Movie options:
+#### Movie options:
 
-###### Use a constant scale throughout the movie:
+##### Use a constant scale throughout the movie:
 
 If checked, the color scale used for the first image will be used throughout the movie. Otherwise, the range will be selected separately for each frame.
 
-###### Fraction of saturated ratio values:
+##### Fraction of saturated ratio values:
 
 This allows you to specify the fraction of the ratio values to allow appearing saturated in the color scale. That is, if it is set to 0, the color scale will cover the entire range of the ratio values, from maximum to minimum (no saturation). If it is set to 0.05, then 95% of the data will fit between the max and min of the color scale, but values outside this range will be saturated. Smaller values for this parameter will make small variations in the ratios easier to see but will saturate very active/inactive areas.
 
-###### Display color bar:
+##### Display color bar:
 
 If checked, a bar showing the color scale, i.e., the ratio value associated with each color in the movie, will be displayed.
 
-###### Create .avi/.mov movie:
+##### Create .avi/.mov movie:
 
 If checked, the movie will be saved as a .avi/.mov.
