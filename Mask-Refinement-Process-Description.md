@@ -10,6 +10,10 @@ For more details, see the parameter descriptions below. The refined masks will b
 
 This allows you to select which channels you want to refine the masks of. By default, all channels will be refined. Select the channels by clicking on them in the "Available Input Channels" box and then clicking "Select->" to move them to the "Selected Channels" box. You can unselect a channel by clicking the "Delete" button.
 
+#### Mask process:
+
+If more than one segmentation process has been run, this allows you to select a mask process from the drop-down menu to use for mask refinement. If choosing “Choose later” and more than one process exists, you will be asked at runtime which process to use.
+
 #### Mask Clean-up:
 
 If this box is checked, the basic mask cleanup procedures will be performed. Either this or "Mask Edge Refinement" must be checked. For descriptions of the individual steps in cleanup (see the parameters described below).
