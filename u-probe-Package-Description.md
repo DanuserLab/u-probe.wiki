@@ -1,4 +1,4 @@
-# Biosensors Package Description:
+# u-probe Package Description:
 
 This package is for processing raw data from fluorescent biosensors into "ratio maps" or "ratio images", which are images that show where and when the protein of interest is active. 
 

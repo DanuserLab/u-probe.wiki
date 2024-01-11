@@ -12,12 +12,12 @@ This allows you to select which channels you want to segment. By default, all ch
 
 #### Use Output from Summation Channel:
 
-Please note, this checkbox is not applicable for the Biosensors package.
+Please note, this checkbox is not applicable for the u-probe package.
 If checked, the segmentation will be applied to the output of the “Generate Summation Channel process”.
 
 #### Generate Summation Channel Process:
 
-Please note, this dropdown menu is not applicable for the Biosensors package.
+Please note, this dropdown menu is not applicable for the u-probe package.
 If more than one “Generate Summation Channel process” has been run, this allows you to select one from the drop-down menu to use for the MSA segmentation. If choosing “Select later” and more than one process exists, you will be asked at runtime which process to use.
 
 #### Manually Set Tightness:
