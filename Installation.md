@@ -8,7 +8,7 @@ We recommend using MATLAB 2021a or newer. You can download MATLAB from the [Math
 
 Click Current Repository, Add, Clone Repository, and provide URL for DanuserLab u-probe Repository (e.g., https://github.com/DanuserLab/u-probe.git).  Select where you will save the data.  We recommend that you save it to to the default location for MATLAB, which is often within your Documents folder (e.g., ~/Documents/MATLAB).
 
-<img width="902" alt="image" src="https://user-images.githubusercontent.com/42547789/218814833-e0935722-d557-41e7-a1b6-6ed61cd8b8ca.png">
+<img width="902" alt="image" src="https://github.com/DanuserLab/u-probe/raw/master/img/wikiInstallation_gitHubDesktop_img.jpg">
 
 # Adding u-probe Repository to MATLAB Path.
 MATLAB needs to know where to look for the u-probe software. Thus, you will need to add the repository to the MATLAB path. To do this, open the MATLAB software. In the command window, type the command (addpath(genpath("path/to/the/u-probe/repository")).  
