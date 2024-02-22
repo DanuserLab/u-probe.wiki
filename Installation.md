@@ -11,5 +11,5 @@ Click Current Repository, Add, Clone Repository, and provide URL for DanuserLab 
 <img width="902" alt="image" src="https://github.com/DanuserLab/u-probe/raw/master/img/wikiInstallation_gitHubDesktop_img.jpg">
 
 # Adding u-probe Repository to MATLAB Path.
-MATLAB needs to know where to look for the u-probe software. Thus, you will need to add the repository to the MATLAB path. To do this, open the MATLAB software. In the command window, type the command (addpath(genpath("path/to/the/u-probe/repository")).  
+MATLAB needs to know where to look for the u-probe software. Thus, you will need to add the repository to the MATLAB path. To do this, open the MATLAB software. In the command window, type the command `addpath(genpath("path/to/the/u-probe/repository")`  
 
