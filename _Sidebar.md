@@ -1,5 +1,6 @@
 - [Home](https://github.com/DanuserLab/u-probe/wiki)
 - [Installation](https://github.com/DanuserLab/u-probe/wiki/Installation)
+- [Getting Started](https://github.com/DanuserLab/u-probe/wiki/Getting-Started)
 
 ---
 
