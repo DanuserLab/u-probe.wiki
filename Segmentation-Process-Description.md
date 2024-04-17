@@ -7,3 +7,9 @@ This process provides a series of segmentation methods to create masks for the m
 #### Choose a segmentation method:
 
 Click this drop-down box to select a method to segment your images. Click the “Setting” button to customize your settings.
+
+Current available methods:
+
+* [Thresholding Process Description](https://github.com/DanuserLab/u-probe/wiki/Thresholding-Process-Description)
+* [MSA (Multi-Scale Automatic) Segmentation Process Description](https://github.com/DanuserLab/u-probe/wiki/MSA-(Multi-Scale-Automatic)-Segmentation-Process-Description)
+* [External Segmentation Process Description](https://github.com/DanuserLab/u-probe/wiki/External-Segmentation-Process-Description)
