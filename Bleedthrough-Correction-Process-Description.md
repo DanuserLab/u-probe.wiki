@@ -20,7 +20,11 @@ This table allows you to input the correction coefficients determined previously
 FRET Ratio Calculation:
 
 The FRET ratio is calculated as follows:
-**Ratio = (1 × DA - α × DD - β × AA) / DD**
+
+$$
+\text{Ratio} = \frac{(1 \times DA - \alpha \times DD - \beta \times AA)}{DD}
+$$
+
 
 where:
 - **DA**: Donor<sub>excitation</sub> Acceptor<sub>emission</sub>
