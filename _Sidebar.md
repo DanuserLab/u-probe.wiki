@@ -17,7 +17,7 @@
 - [Background Subtraction Process Description](https://github.com/DanuserLab/u-probe/wiki/Background-Subtraction-Process-Description)
 - [Transformation Process Description](https://github.com/DanuserLab/u-probe/wiki/Transformation-Process-Description)
   - [Alignment/Registration Transform Creation Description](https://github.com/DanuserLab/u-probe/wiki/Alignment-Registration-Transform-Creation-Description)
-- [Bleedthrough/Crosstalk Correction Process Description](https://github.com/DanuserLab/u-probe/wiki/Bleedthrough-Crosstalk-Correction-Process-Description)
+- [Bleedthrough Correction Process Description](https://github.com/DanuserLab/u-probe/wiki/Bleedthrough-Correction-Process-Description)
   - [Bleedthrough Coefficient Calculation Description](https://github.com/DanuserLab/u-probe/wiki/Bleedthrough-Coefficient-Calculation-Description)
 - [Ratioing Process Description](https://github.com/DanuserLab/u-probe/wiki/Ratioing-Process-Description)
 - [Photobleach Correction Process Description](https://github.com/DanuserLab/u-probe/wiki/Photobleach-Correction-Process-Description)
