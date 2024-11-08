@@ -17,7 +17,7 @@ This allows you to select the channel for bleedthrough correction. This should b
 
 This table allows you to input the correction coefficients determined previously. The column specifies the coefficients to use for bleedthrough correction. You can specify a coefficient for each valid channel. Please refer below for more information on bleedthrough coefficients.
 
-#### FRET Ratio Calculation
+FRET Ratio Calculation:
 
 The FRET ratio is calculated as follows:
 **Ratio = (1 × DA - α × DD - β × AA) / DD**
@@ -28,4 +28,4 @@ where:
 - **AA**: Acceptor<sub>excitation</sub> Acceptor<sub>emission</sub>
 - **α** and **β** are correction coefficients for bleedthrough. Note that the coefficient for DA is always 1.
 
-Before running FRET, a control experiment is needed to determine **α**, and another control experiment is required to determine **β**. These coefficients can be calculated from the bleedthrough control experiments using the Bleedthrough Coefficient Calculation tool in the “Tools” menu on the “Control Panel – u-probe” (see [the user's manual](https://github.com/DanuserLab/u-probe/wiki/Bleedthrough-Coefficient-Calculation-Description) for more details).
+Before running FRET, a control experiment is needed to determine **α**, and another control experiment is needed to determine **β**. These coefficients can be calculated from the bleedthrough control experiments using the Bleedthrough Coefficient Calculation tool in the “Tools” menu on the “Control Panel – u-probe” (see [the user's manual](https://github.com/DanuserLab/u-probe/wiki/Bleedthrough-Coefficient-Calculation-Description) for more details).
