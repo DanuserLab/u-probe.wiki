@@ -43,3 +43,19 @@ This specifies the number of objects to keep in each mask. That is, if Object Nu
 #### Final Refinement Radius:
 
 This parameter specifies the radius of morphological closing for the final refinement.
+
+#### Display Output Figures:
+
+If checked, the output figures will be displayed during the running of the process.
+
+#### Verbose:
+
+If checked, verbose mode will be turned on when running the process.
+
+#### Preview Segmented Image:
+
+If checked, the result of the segmented image for the selected channel and the specified frame will be displayed in a separate figure. The preview of the segmented image will be automatically updated when other parameters are updated on the setting GUI.
+
+#### Frame:
+
+This text box and slider bar allow the user to specify which frame will be displayed for the preview of the segmented image. Please allow time for the preview of the segmented image to be updated when a frame number is changed.
