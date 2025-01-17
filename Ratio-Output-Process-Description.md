@@ -10,10 +10,6 @@ This box allows you to select the channel which is the NUMERATOR of the ratio im
 
 #### TIF export options:
 
-##### Scale Factor:
-
-This is the number that the ratio images will be multiplied by before being saved as .tif images. It is recommended that this number be fairly large (1000 is a good starting point) to minimize rounding error. It is also important that this number be kept constant among different experiments, if the resulting ratio images are to be compared.
-
 ##### Select Path:
 
 This allows you to specify the directory to save the .tif ratio images to. They will be saved to a subdirectory of this folder called "ratio_tiffs", with one .tif file per ratio image.
