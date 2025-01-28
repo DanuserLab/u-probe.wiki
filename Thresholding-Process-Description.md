@@ -32,6 +32,8 @@ N. Otsu. A threshold selection method from gray-level histograms. IEEE Transacti
 P.L. Rosin. Unimodal thresholding. Pattern recognition, 2001. 34(11): p. 2083-2096.
 -	Gradient-based: This function selects a threshold, which corresponds to a strong spatial gradient in intensities between background and foreground.
 
+<img src="https://github.com/DanuserLab/u-probe/raw/master/img/Minmax_vs_Otsu_vs_Rosin_based_thresholding.jpg" alt="Minmax_vs_Otsu_vs_Rosin_based_thresholding" width="850">
+
 #### Maximum threshold jump:
 
 The thresholds are calculated for each frame individually. This check box option allows you to suppress unrealistically large changes between frames. If the maximum threshold jump is non-zero, any changes in the automatically selected threshold value greater than the value specified will be suppressed by using the most recent good threshold. That is, if the value is set to 2.0 and the threshold changes by a factor of 2.2 between two consecutive frames, the new threshold will be ignored and the previous threshold will continue to be used until the automatic threshold is less than 2.0 times different. This option is ignored if the user specifies a threshold.
