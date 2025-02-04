@@ -4,7 +4,7 @@ This process segments a single-cell image by combining multiple different segmen
 
 For more information, please see [Noh et al., Cell Systems. 13.6 (2022).](https://doi.org/10.1016/j.cels.2022.05.003)
 
-For the explanation of MSA segmentation, please see [this document](https://github.com/DanuserLab/u-probe/raw/master/img/MSA.pdf).
+For the explanation of MSA segmentation, please see [this document](https://github.com/DanuserLab/u-probe/blob/master/img/MSA.pdf).
 
 ### Parameter Descriptions:
 
