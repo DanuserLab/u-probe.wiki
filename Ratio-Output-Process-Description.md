@@ -10,6 +10,32 @@ This box allows you to select the channel which is the NUMERATOR of the ratio im
 
 #### TIF export options:
 
+##### Customize color limits
+
+If checked, it enables the "color limits options" panel, and allows you to manually specify the color scale of the ratio output tiff images.
+
+#### Color limits options:
+
+##### Manually set color limits by values
+
+If checked, it allows you to manually specify the color scale limits by values. If unchecked, it enables the "manually set color limits by percentages as decimals" panel, allowing you to manually specify the lower and upper color scale limits based on the percentage cut-offs.
+
+##### Low-end color limit value:
+
+This allows you to specify the lower bound of the color scale. The minimum allowed value is the lowest color scale value across all ratio output images.
+
+##### High-end color limit value:
+
+This allows you to specify the upper bound of the color scale. The maximum allowed value is the highest color scale value across all ratio output images.
+
+##### Low-end color limit cut-off:
+
+This allows you to specify the lower cut-off for the color scale as a decimal percentage. For example, setting this to 0.05 will replace the bottom 5% of data in the color scale range with the new minimum.
+
+##### High-end color limit cut-off
+
+This allows you to specify the upper cut-off for the color scale as a decimal percentage. For example, setting this to 0.1 will replace the top 10% of data in the color scale range with the new maximum.
+
 ##### Select Path:
 
 This allows you to specify the directory to save the .tif ratio images to. They will be saved to a subdirectory of this folder called "ratio_tiffs", with one .tif file per ratio image.
@@ -23,10 +49,6 @@ This allows you to export the ratio output as a movie (in .avi and/or .mov forma
 ##### Use a constant scale throughout the movie:
 
 If checked, the color scale used for the first image will be used throughout the movie. Otherwise, the range will be selected separately for each frame.
-
-##### Fraction of saturated ratio values:
-
-This allows you to specify the fraction of the ratio values to allow appearing saturated in the color scale. That is, if it is set to 0, the color scale will cover the entire range of the ratio values, from maximum to minimum (no saturation). If it is set to 0.05, then 95% of the data will fit between the max and min of the color scale, but values outside this range will be saturated. Smaller values for this parameter will make small variations in the ratios easier to see but will saturate very active/inactive areas.
 
 ##### Display color bar:
 
