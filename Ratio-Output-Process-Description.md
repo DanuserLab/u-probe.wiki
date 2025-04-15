@@ -1,6 +1,6 @@
 ## Ratio Output Process Description:
 
-This process allows you to export the ratio images you have created in step 10 (or step 11, if photobleach correction has been applied) as .tif images. This requires multiplying the images by a large number called a "scale factor". This is necessary because the ratio images themselves are small, non-integer values (usually between 0.5 and 5), while .tif images can only store positive integer values. If these ratios are converted to integers without multiplying by a scale factor, there would be severe rounding error in the images. Alternatively, you can use the ratio images themselves, which are stored as floating-point MATLAB .mat files in the movie's output directory.
+This process allows you to export the ratio images you have created in step 10 (or step 11, if photobleach correction has been applied) as 32 bit .tif images.
 
 ### Parameter Descriptions:
 
