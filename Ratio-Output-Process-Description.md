@@ -16,25 +16,25 @@ If checked, it enables the "color limits options" panel, and allows you to manua
 
 #### Color limits options:
 
-##### Manually set color limits by values
+##### Manually set percentage of lower and upper color limits
 
-If checked, it allows you to manually specify the color scale limits by values. If unchecked, it enables the "manually set color limits by percentages as decimals" panel, allowing you to manually specify the lower and upper color scale limits based on the percentage cut-offs.
+If checked, it allows you to manually specify the color scale limits by percentage. If unchecked, it enables the "manually set color limits by values" panel, allowing you to manually specify the lower and upper color scale limit values.
 
-##### Low-end color limit value:
+##### Lower color limit %:
 
-This allows you to specify the lower bound of the color scale. The minimum allowed value is the lowest color scale value across all ratio output images.
+This allows you to specify the lower color scale percentage. For example, setting this to 5% will replace the bottom 5% of data in the color scale range with the new minimum.
 
-##### High-end color limit value:
+##### Upper color limit %:
 
-This allows you to specify the upper bound of the color scale. The maximum allowed value is the highest color scale value across all ratio output images.
+This allows you to specify the upper color scale percentage. For example, setting this to 99% will replace the top 1% of data in the color scale range with the new maximum.
 
-##### Low-end color limit cut-off:
+##### Lower color limit value:
 
-This allows you to specify the lower cut-off for the color scale as a decimal percentage. For example, setting this to 0.05 will replace the bottom 5% of data in the color scale range with the new minimum.
+This allows you to specify the lower bound of the color scale. The value can go lower than the lowest color scale value across all ratio output images, to facilitate batch analysis across multiple movies.
 
-##### High-end color limit cut-off
+##### Upper color limit value:
 
-This allows you to specify the upper cut-off for the color scale as a decimal percentage. For example, setting this to 0.1 will replace the top 10% of data in the color scale range with the new maximum.
+This allows you to specify the upper bound of the color scale. The value can go higher than the highest color scale value across all ratio output images, to facilitate batch analysis across multiple movies.
 
 ##### Select Path:
 
