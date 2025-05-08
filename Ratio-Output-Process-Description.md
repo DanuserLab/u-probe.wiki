@@ -48,7 +48,7 @@ This allows you to export the ratio output as a movie (in .avi and/or .mov forma
 
 ##### Use a constant scale throughout the movie:
 
-If checked, the customized color scale set above will be used throughout the movie. If the color limits are not manually set, the intensity limits of the output images will be used as the color bar limits. If unchecked, the range will be selected separately for each frame.
+If checked, the customized color scale set above will be used throughout the movie. If the color limits are not manually set, the constant scale will be based on the overall minimum and maximum intensity values across all output images. If unchecked, the range will be selected separately for each frame.
 
 ##### Display color bar:
 
