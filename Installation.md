@@ -7,7 +7,7 @@ u-probe can be used in two ways:
 ## Installing MATLAB
 We recommend using MATLAB 2021a or newer. You can download MATLAB from the [Mathworks](https://www.mathworks.com) website. If your institution does not have a license, you can temporarily use a trial version.
 
-📺 Video guide: [Watch the YouTube tutorial for Option 1 installation](https://www.youtube.com/watch?v=6t3k9WMSSo4)
+📺 Video guide: [Watch the YouTube tutorial for Option 1 installation](https://youtu.be/6t3k9WMSSo4?si=hZ1Ca2OGh-O2Qvlh)
 
 ## Cloning Git Repository
 - For Windows-based machines, install [Git for Windows](https://gitforwindows.org)
