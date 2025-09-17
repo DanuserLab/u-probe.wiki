@@ -1,5 +1,11 @@
 # Getting Started
+This page will help you set up and start using u-probe. It first shows you how to launch u-quantify, our software suite, then how to create a MovieData object, and finally how to launch u-probe.
 
+A MovieData is an in-house built data structure that holds links to raw images, original metadata, stored links to analysis results, and parameters utilized for image processing. It keeps raw data separate from analysis and provides flexibility to re-run analyses with different parameters without altering the original data.
+
+📺 Video guide: [How to Create the MovieData (YouTube tutorial)](https://www.youtube.com/watch?v=3UyGaxNV1ig)
+
+## Launching u-quantify
 To launch the u-probe software, type below command in the MATLAB command window: 
 
     u_quantify()
