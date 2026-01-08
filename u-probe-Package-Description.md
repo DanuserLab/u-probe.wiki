@@ -6,6 +6,8 @@ These ratio images rely on the comparison of two images: an activity image, whos
 
 Before the images can be divided, we need to be sure that the only difference between the two images is the activation of the protein. This requires that both images undergo several corrections prior to the ratioing, and a photobleach correction after the ratioing. For more information on these steps, click the help icon next to each step.
 
+📺 Tutorial video: [How to Run u-probe (YouTube)](https://youtu.be/O9bch5v-ml8?si=sms1eE1TX0bbVMcy)
+
 **IMPORTANT NOTE:**
 
 If multiple movies are processed, it is important that their channels be in THE SAME ORDER. That is, if movie one has Channel 1 = CFP, channel 2 = FRET, then movie two must also have Channel 1 = CFP, channel 2 = FRET, NOT the other way around.
