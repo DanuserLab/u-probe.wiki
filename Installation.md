@@ -9,6 +9,12 @@ We recommend using MATLAB 2021a or newer. You can download MATLAB from the [Math
 
 📺 Video guide: [Watch the YouTube tutorial for Option 1 installation](https://youtu.be/6t3k9WMSSo4?si=hZ1Ca2OGh-O2Qvlh)
 
+The u-probe package uses the following toolboxes, ensure they are installed in your MATLAB environment:
+- Image Processing Toolbox
+- Statistics and Machine Learning Toolbox
+- Curve Fitting Toolbox
+- Parallel Computing Toolbox
+
 ## Cloning Git Repository
 - For Windows-based machines, install [Git for Windows](https://gitforwindows.org)
 - Install [GitHub Desktop](https://desktop.github.com) (not available on Linux)
